@@ -1,1 +1,1 @@
-![Sleepy Bee](https://github.com/inassa/SleepyBee/blob/master/img/iconsb.png)Welcome to the SleepyBee!
+![Sleepy Bee](https://github.com/inassa/SleepyBee/blob/master/iconsb.png)Welcome to the SleepyBee!
